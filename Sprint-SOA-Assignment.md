@@ -6,6 +6,7 @@ Created a Inline VF Page in Account, which will get the number of contacts and s
 
 **Components**
 VF_ContactCountController - Apex Class
+
 VF_ContactCount - Visualforce Page
 
 **Solution 2**
@@ -13,6 +14,7 @@ Trigger can be written in Contact and this will update the related account which
 
 **Components**
 ContactTrigger - Apex Trigger
+
 ContactTriggerHelper - Apex Class
 
 
@@ -24,8 +26,10 @@ Build a basic lightning component that can query a list of 10 most recently crea
 
 **Solution**
 Created a Lightning Component and App which will query the account and will display that in component
+
 **Components**
 AccountListView - Lightning Component
+
 RecentAccounts - Lightning App
 
 
