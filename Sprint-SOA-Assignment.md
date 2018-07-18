@@ -3,12 +3,14 @@ Create a field on Account named "Number of Contacts". Populate this field with t
 
 **Solution 1**
 Created a Inline VF Page in Account, which will get the number of contacts and show it in the screen
+
 **Components**
 VF_ContactCountController - Apex Class
 VF_ContactCount - Visualforce Page
 
 **Solution 2**
 Trigger can be written in Contact and this will update the related account which will give the count of contacts.
+
 **Components**
 ContactTrigger - Apex Trigger
 ContactTriggerHelper - Apex Class
