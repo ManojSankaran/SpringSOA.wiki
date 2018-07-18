@@ -47,3 +47,5 @@ Created a Apex Class and Wrapper Class to parse the response we are getting the 
 
 **Components**
 
+HttpRequestClass - Apex Class
+IntegrationResponse - Apex Class
