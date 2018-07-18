@@ -37,3 +37,13 @@ RecentAccounts - Lightning App
 
 
 ***
+
+**Requirement 3**
+Make a basic http callout and print the result using system.debug "https://postman-echo.com/get?foo1=bar1&foo2=bar2"
+
+**Solution**
+
+Created a Apex Class and Wrapper Class to parse the response we are getting the request.
+
+**Components**
+
