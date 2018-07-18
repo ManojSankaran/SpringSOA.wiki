@@ -5,6 +5,7 @@ Create a field on Account named "Number of Contacts". Populate this field with t
 Created a Inline VF Page in Account, which will get the number of contacts and show it in the screen
 
 **Components**
+
 VF_ContactCountController - Apex Class
 
 VF_ContactCount - Visualforce Page
@@ -13,6 +14,7 @@ VF_ContactCount - Visualforce Page
 Trigger can be written in Contact and this will update the related account which will give the count of contacts.
 
 **Components**
+
 ContactTrigger - Apex Trigger
 
 ContactTriggerHelper - Apex Class
@@ -28,6 +30,7 @@ Build a basic lightning component that can query a list of 10 most recently crea
 Created a Lightning Component and App which will query the account and will display that in component
 
 **Components**
+
 AccountListView - Lightning Component
 
 RecentAccounts - Lightning App
