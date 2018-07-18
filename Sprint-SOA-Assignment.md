@@ -22,3 +22,9 @@ Build a basic lightning component that can query a list of 10 most recently crea
 
 **Solution**
 Created a Lightning Component and App which will query the account and will display that in component
+**Components**
+AccountListView - Lightning Component
+RecentAccounts - Lightning App
+
+
+***
